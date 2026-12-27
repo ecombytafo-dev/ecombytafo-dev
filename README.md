@@ -15,16 +15,19 @@ On GitHub I build small, practical tools for marketplace sellers — the calcula
 
 | Project | What it does | Who it helps |
 |---|---|---|
-| **Marketplace Profit Calculator** | Profit, margin, ROI and break-even ACOS from price, costs, marketplace fee % and ad spend | Sellers checking if a product is worth launching |
-| **PPC Metrics Calculator** | CTR, CPC, conversion rate, ACOS and ROAS from campaign numbers | Advertisers reviewing Amazon/Walmart PPC performance |
-| **Listing Title Checker** | Title length, missing target keywords, repeated words and a quality score | Sellers polishing listings before publishing |
+| **[Ecom Tools Hub](https://ecombytafo-dev.github.io/ecom-tools-hub/)** | Four free browser calculators — profit, PPC metrics, title checker, inventory reorder. No install, no sign-up | Any seller who wants answers in seconds |
+| **[Marketplace Profit Calculator](https://github.com/ecombytafo-dev/marketplace-profit-calculator)** | Profit, margin, ROI and break-even ACOS from price, costs, marketplace fee % and ad spend | Sellers checking if a product is worth launching |
+| **[PPC Metrics Calculator](https://github.com/ecombytafo-dev/ppc-metrics-calculator)** | CTR, CPC, conversion rate, ACOS and ROAS from campaign numbers | Advertisers reviewing Amazon/Walmart PPC performance |
+| **[PPC CSV Analyser](https://github.com/ecombytafo-dev/ppc-csv-analyser)** | Reads a PPC/search-term CSV and finds wasted spend, top keywords and pause candidates | Advertisers cutting money-losing keywords |
+| **[Inventory Reorder Calculator](https://github.com/ecombytafo-dev/inventory-reorder-calculator)** | Reorder point, safety stock, days of cover and stockout risk | Sellers who never want to stock out |
+| **[Listing Title Checker](https://github.com/ecombytafo-dev/listing-title-checker)** | Title length, missing target keywords, repeated words and a quality score | Sellers polishing listings before publishing |
+| **[Keyword Frequency Helper](https://github.com/ecombytafo-dev/keyword-frequency-helper)** | Keyword density, top phrases, missing keywords and stuffing warnings | Sellers optimising listing copy |
 
 ## Currently building
 
-- Web versions of these calculators with live demos
-- CSV analysers for PPC and sales reports
-- An inventory reorder-point calculator
-- A seller tools hub that links everything together
+- More free tools in the Ecom Tools Hub (fee estimator, keyword helper)
+- A combined seller dashboard
+- Price and competitor tracking templates
 
 ## Connect
 
