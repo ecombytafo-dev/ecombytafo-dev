@@ -15,7 +15,7 @@ On GitHub I build small, practical tools for marketplace sellers — the calcula
 
 | Project | What it does | Who it helps |
 |---|---|---|
-| **[Ecom Tools Hub](https://ecombytafo-dev.github.io/ecom-tools-hub/)** | Eight free browser calculators — profit, PPC metrics, title checker, inventory reorder, target-margin pricing, discount impact, keyword frequency, Amazon fee estimator. Plus my [About Me portfolio](https://ecombytafo-dev.github.io/ecom-tools-hub/about.html). No install, no sign-up | Any seller who wants answers in seconds |
+| **[Ecom Tools Hub](https://ecombytafo-dev.github.io/ecom-tools-hub/)** | Eight free browser calculators in four categories (Profit & Pricing, PPC & Advertising, Listings & Keywords, Inventory & Stock) — profit, PPC metrics, title checker, inventory reorder, target-margin pricing, discount impact, keyword frequency, Amazon fee estimator. Plus my [About Me portfolio](https://ecombytafo-dev.github.io/ecom-tools-hub/about.html). No install, no sign-up | Any seller who wants answers in seconds |
 | **[Marketplace Profit Calculator](https://github.com/ecombytafo-dev/marketplace-profit-calculator)** | Profit, margin, ROI and break-even ACOS from price, costs, marketplace fee % and ad spend | Sellers checking if a product is worth launching |
 | **[PPC Metrics Calculator](https://github.com/ecombytafo-dev/ppc-metrics-calculator)** | CTR, CPC, conversion rate, ACOS and ROAS from campaign numbers | Advertisers reviewing Amazon/Walmart PPC performance |
 | **[PPC CSV Analyser](https://github.com/ecombytafo-dev/ppc-csv-analyser)** | Reads a PPC/search-term CSV and finds wasted spend, top keywords and pause candidates | Advertisers cutting money-losing keywords |
