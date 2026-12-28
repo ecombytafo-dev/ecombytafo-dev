@@ -1,12 +1,12 @@
 # Tafazul Khan | Ecom by Tafo
 
-**Founder, Ecom by Tafo** — marketplace specialist helping sellers grow on **Walmart, Amazon, eBay, Shopify and TikTok Shop**: seller approval & setup, listings, PPC and day-to-day marketplace operations. Based in Quetta, Pakistan, working with sellers remotely.
+**Founder, Ecom by Tafo** — marketplace specialist helping sellers grow on **Walmart, Amazon, eBay, Shopify and TikTok Shop**: seller approval & setup, listings, PPC and day-to-day marketplace operations. Working remotely with sellers in the US, UK, Europe and Canada.
 
 On GitHub I build small, practical tools for marketplace sellers — the calculators and checkers I wish every seller had open before launching a product, setting a PPC budget, or publishing a listing. Each project is simple, tested, and documented so anyone can run it in a minute.
 
 ## What I work on
 
-- **Walmart Marketplace** — seller approval, account setup and growth (my specialty)
+- **Walmart Marketplace** — seller approval, account setup and growth
 - **Amazon** — PPC advertising and listing optimization
 - **TikTok Shop, eBay & Shopify** — store setup and operations
 - **Google Ads & Meta Ads** — paid traffic for e-commerce brands
